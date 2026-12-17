@@ -1,0 +1,6 @@
+{
+  "name": "QRYVEXA",
+  "description": "An Intelligent Software Supply Chain Threat Detection and Defense Platform using the DERIVERA Security Framework.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
